@@ -26,7 +26,7 @@
 - ⚡ Motto: *“Code. Build. Inspire.”*  
 - 📖 Always eager to explore **new technologies** & contribute to open-source  
 - 🌱 Currently preparing for **placements & competitive exams**  
-- 📧 Reach me anytime: **ashishkumar62055@gmail.com**  
+- 📧 Reach me anytime: **sanatanii.ashish@gmail.com**  
 - 💬 Ask me about anything here!  
 
 ---
