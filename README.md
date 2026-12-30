@@ -27,7 +27,7 @@ Seatora, Arogyx and Schoolhouse are private. You can see Seatora and Arogyx scre
 ## Code you can read here
 
 - [sahubyte_user](https://github.com/ashish-kumar108/sahubyte_user) and [sahubyte_vendor](https://github.com/ashish-kumar108/sahubyte_vendor): two connected repair service apps in MVVM, with 32 automated tests
-- [suraksha-setu-flutter](https://github.com/ashish-kumar108/suraksha-setu-flutter): coaching app with student, instructor and admin roles
+- [suraksha-setu-flutter](https://github.com/ashish-kumar108/suraksha-setu-flutter): coaching app with student and teacher sides
 - [diet-and-nutrition-flutter](https://github.com/ashish-kumar108/diet-and-nutrition-flutter): food search, calorie targets and progress charts
 - [mindease-flutter](https://github.com/ashish-kumar108/mindease-flutter): guided audio sessions with Firebase sign-in
 
