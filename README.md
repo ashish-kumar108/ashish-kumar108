@@ -1,90 +1,43 @@
-<!-- Banner / Header -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216657029-5cf9a49b-dc02-4046-98af-4937c4a89e20.gif" alt="Coding" width="600"/>
-</p>
+<a href="https://ashish-kumar-flutter.vercel.app"><img src="assets/banner.png" alt="Ashish Kumar, Flutter Developer. 5K+ downloads on Selorize, 4.8 rating on RentMeter." width="100%"></a>
 
-<h1 align="center">Hi 👋, I'm Ashish Kumar</h1>
-<h3 align="center">🚀 Flutter Developer | 📱 Mobile App Enthusiast | 🌐 Tech Explorer</h3>
+I'm a Flutter developer with two apps live on Google Play. I currently lead RentMeter at DiziSpark Technologies, and I build full products on the side: the app, the backend and the release.
 
-<!-- Tagline with rainbow gradient -->
-<p align="center">
-  <span style="font-size:22px; font-weight:bold;
-    background: linear-gradient(90deg, #00c6ff, #0072ff, #40e0d0, #8a2be2, #00c6ff);
-    -webkit-background-clip: text;
-    color: transparent;">
-    ✨ Building Impactful Apps with Flutter ✨
-  </span>
-</p>
+**[See my work and try a live demo](https://ashish-kumar-flutter.vercel.app)** | **[Resume (PDF)](https://ashish-kumar-flutter.vercel.app/assets/Ashish_Kumar_Resume.pdf)** | **[LinkedIn](https://www.linkedin.com/in/sanatanii-ashish/)** | **[Email](mailto:ashishkrsingh499@gmail.com)**
 
----
+## Live on Google Play
 
-### 👨‍💻 About Me  
-- 🎓 Final Year **Computer Engineering** Student  
-- 📱 Passionate about **Mobile App Development** with Flutter & Firebase  
-- 🌟 Exploring modern tech  
-- 💡 Believer in learning by building **real-world projects**  
-- ⚡ Motto: *“Code. Build. Inspire.”*  
-- 📖 Always eager to explore **new technologies** & contribute to open-source  
-- 🌱 Currently preparing for **placements & competitive exams**  
-- 📧 Reach me anytime: **sanatanii.ashish@gmail.com**  
-- 💬 Ask me about anything here!  
+| App | What it does | My part |
+| --- | --- | --- |
+| [**RentMeter**](https://play.google.com/store/apps/details?id=com.rentmeter.owner)<br>4.8 rating, 1K+ downloads | Rent, rooms and tenants for landlords and PG owners | I lead delivery on Android, web and Windows |
+| [**Selorize**](https://play.google.com/store/apps/details?id=com.selorize.app)<br>5K+ downloads | Sell a used phone from home | I built the seller flow, from device details to price and pickup |
 
----
+Play Store figures checked on 30 December 2026.
 
-## 🚀 Tech Stack  
+## Products I built end to end
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square" />
-  <img src="https://img.shields.io/badge/Cloud%20Firestore-FFA000?logo=firebase&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/REST%20API-FF6A00?logo=cloudflare&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/OOP-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Problem%20Solving-0B84ED?style=flat-square" />
-</p>
+| Product | What it does | Built with |
+| --- | --- | --- |
+| **Seatora** | Study library app: seat map, QR check-in, fees, reminders, offline sync | Flutter, Node.js, PostgreSQL |
+| **Arogyx** | Clinic ERP: booking, live token queue, prescriptions, billing | Next.js, TypeScript, PostgreSQL |
+| **Schoolhouse** | School ERP: office portal with a teacher and family app | Flutter, Node.js, SQLite |
+| [**Suraksha Setu**](https://github.com/ashish-kumar108/suraksha-setu-flutter) | Coaching platform: courses, quizzes, attendance, certificates | Flutter, PHP, MySQL |
 
----
+Seatora, Arogyx and Schoolhouse are private. You can see Seatora and Arogyx screens on [my site](https://ashish-kumar-flutter.vercel.app/#work).
 
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashish-kumar108&show_icons=true&theme=tokyonight&rank_icon=github" alt="stats" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashish-kumar108&theme=tokyonight" alt="streak" height="160"/>
-</p>
+## Code you can read here
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashish-kumar108&layout=compact&theme=tokyonight" alt="languages" />
-</p>
+- [sahubyte_user](https://github.com/ashish-kumar108/sahubyte_user) and [sahubyte_vendor](https://github.com/ashish-kumar108/sahubyte_vendor): two connected repair service apps in MVVM, with 32 automated tests
+- [suraksha-setu-flutter](https://github.com/ashish-kumar108/suraksha-setu-flutter): coaching app with student, instructor and admin roles
+- [diet-and-nutrition-flutter](https://github.com/ashish-kumar108/diet-and-nutrition-flutter): food search, calorie targets and progress charts
+- [mindease-flutter](https://github.com/ashish-kumar108/mindease-flutter): guided audio sessions with Firebase sign-in
 
----
+## What I work with
 
-### 🌟 Featured Projects  
-- **VedPath** → Hindu-themed quiz app with categories like Vedas, Upanishads, Ramayana & Gita  
-- **CodeCrack** → Coding quiz app to challenge programming knowledge  
-- **Weather App** → Real-time weather forecasting app  
-- **BMI Calculator** → Simple and interactive body mass index calculator  
-- **Nutrition Tracker** → Track daily calories and nutrition intake  
-- **Unit Converter** → Convert units easily with a smooth UI  
+**Apps:** Flutter, Dart, Java, Riverpod, BLoC, GetX, Provider, MVVM<br>
+**Backend:** Node.js, Express, PHP, REST APIs, Firebase<br>
+**Web:** React, Next.js, TypeScript<br>
+**Data and payments:** PostgreSQL, MySQL, MongoDB, SQLite, Firestore, Razorpay
 
----
+## Work with me
 
-### 🌐 Connect With Me  
-<p align="center">
-  <a href="https://www.linkedin.com/in/sanatanii-ashish/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/sanatanii_ashis" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://www.instagram.com/ashishpawarx/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:sanatanii.ashish@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">
-  ⭐️ Crafted with passion by <a href="https://github.com/ashish-kumar108">Ashish Kumar</a>
-</p>
+I'm open to Flutter roles and freelance projects. Write to [ashishkrsingh499@gmail.com](mailto:ashishkrsingh499@gmail.com) or message me on [WhatsApp](https://wa.me/917488072501).
